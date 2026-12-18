@@ -1,0 +1,108 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/widget_glass_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="◈  РАСПИСАНИЕ"
+            android:textColor="#B7C9F5"
+            android:textSize="10sp"
+            android:letterSpacing="0.08"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/widget_day"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="СЕГОДНЯ"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:background="@drawable/widget_glass_subtle"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:paddingTop="9dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.08"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:background="@drawable/widget_glass_card">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="●  ПЕРВЫЙ УРОК"
+                android:textColor="#70A9FF"
+                android:textSize="9sp"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/widget_current"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Добавь уроки"
+                android:textColor="#F3F6FF"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:paddingTop="7dp"/>
+            <TextView
+                android:id="@+id/widget_room"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Кабинет не указан"
+                android:textColor="#AAB9DA"
+                android:textSize="11sp"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.92"
+            android:orientation="vertical"
+            android:paddingLeft="12dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ДАЛЬШЕ ПО СПИСКУ"
+                android:textColor="#879CC7"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:paddingBottom="7dp"/>
+            <TextView
+                android:id="@+id/widget_lessons"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="Уроки появятся здесь"
+                android:textColor="#E0E9FF"
+                android:textSize="12sp"
+                android:lineSpacingExtra="5dp"
+                android:maxLines="5"
+                android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
